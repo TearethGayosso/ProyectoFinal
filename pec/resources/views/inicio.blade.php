@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <style>
@@ -129,16 +129,16 @@ body {
 
 /* Columna Derecha: Ilustración */
 .hero-image {
-    flex: 1.2;
-    display: flex;
+    flex: 1.1;
+    display: table;
     justify-content: flex-end;
-    align-items: center;
+    align-items: left;
 }
 
 .hero-image img {
-    max-width: 100%;
+    max-width: 65%;
     height: auto;
-    display: block;
+    display: table;
 }
 
 /* --- Diseño Responsivo (Móviles y Tablets) --- */
@@ -187,16 +187,15 @@ body {
         <div class="hero-content">
             <h1>La reforestacion<br>es la nueva moda<br>,¡salva al planeta!</h1>
             <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-                Sed in bibendum nisl. Sed euismod lectus turpis, porta 
-                suscipit dolor
+                En esta pagina de indagara sobre la reforestacion exclusivamente del cbta35 "leona vicario
+                y algunos consejos para que te sumes a nuestro causa de mejorar mi entorno"
             </p>
             <a href="{{ route ('acercade') }}" data-nav="Acerca De" class="btn-primary">Explora</a>
         </div>
 
         <div class="hero-image">
             <!-- Reemplaza 'ilustracion.png' con la ruta de tu imagen 3D recortada -->
-            <img src="refo.jpg.png" alt="fotografia de las afueras del plantel">
+           <img src="cbta.png" alt="fotografia de las afueras del plantel">
         </div>
     </main>
 
